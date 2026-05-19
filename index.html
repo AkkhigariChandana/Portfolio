@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>development Portfolio Template</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><span class="gradient-text">Portfolio</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <p class="subtitle">WELCOME TO MY PORTFOLIO</p>
+        <h1 class="title">Hi, I'm <span class="gradient-text">Chandana Akkhigari</span></h1>
+        <h2 class="typing-text"><span id="typewriter"></span><span class="cursor">|</span></h2>
+        <p class="description">
+            I am a passionate Software Developer bridging the gap between elegant frontend interfaces and robust backend architectures. With a strong foundation in core engineering principles and a drive for continuous learning, I specialize in transforming complex problems into intuitive, scalable web solutions. Whether it's optimizing database workflows or crafting responsive UI, I thrive on building digital experiences that leave a lasting impact.
+        </p>
+        <div class="btn-group">
+    <a href="#projects" class="btn btn-primary">View Projects &rarr;</a>
+    <a href="chandana Resume.pdf" download="chandana Resume.pdf" class="btn btn-outline" target="_blank">
+        <i class="fa-solid fa-download"></i> Download Resume
+    </a>
+</div>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="underline"></div>
+<div class="about-text">
+                <h3>B.Tech CSE Student & Full-Stack Developer</h3>
+                <p>Hello! I am a dedicated Computer Science undergraduate with a deep-rooted passion for software engineering. My journey in tech started with a fascination for how things work under the hood, which quickly evolved into a love for writing clean, efficient code and architecting complete systems.</p>
+                <p>I am currently pursuing my engineering degree, maintaining a strong academic CGPA of 8.5 focusing on core subjects like Data Structures, Algorithms, and Object-Oriented Programming in Python. My technical philosophy centers around building scalable, user-centric applications. I don't just write code; I strive to architect solutions that are maintainable secure.</p>
+                <p>Beyond the screen, I am an active participant in the tech community. I regularly engage in hackathons, tackle complex algorithmic challenges, and continuously explore modern web technologies like React and Firebase. I am actively seeking a software development internship where I can contribute to meaningful projects and accelerate my professional growth in a collaborative environment.</p>
+            </div>
+            <div class="stats-container" id="stats-container">
+                </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section bg-alt">
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+        <div class="underline"></div>
+        
+        <div class="skills-grid" id="skills-container">
+            </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <div class="underline"></div>
+
+        <div class="projects-grid" id="projects-container">
+            </div>
+    </section>
+
+    <section id="experience" class="section bg-alt">
+        <h2 class="section-title">My <span class="gradient-text">Journey</span></h2>
+        <div class="underline"></div>
+
+        <div class="journey-content">
+            <div class="timeline" id="experience-container">
+                </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <div class="underline"></div>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Let's talk about everything!</h3>
+                <p>Feel free to reach out for collaborations, hackathons, or just a friendly chat.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            <form class="contact-form" onsubmit="event.preventDefault();">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Your Name. Built with HTML, CSS & JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
